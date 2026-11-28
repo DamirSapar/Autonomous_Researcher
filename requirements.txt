@@ -1,0 +1,16 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+supabase>=2.0.0
+openai>=1.0.0
+pydantic>=2.0.0
+langchain-core>=0.1.0
+langgraph>=0.0.1
+sse-starlette>=1.6.0
+pydantic-settings
+langchain-openai
+supabase
+langchain-community
+ddgs
+langgraph-checkpoint-postgres
+psycopg-binary
+psycopg-pool
